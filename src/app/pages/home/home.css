@@ -1,0 +1,51 @@
+.category-card {
+    perspective: 1000px;
+}
+
+.category-card img {
+    transform: translateZ(0);
+}
+
+.category-card:hover h3 {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.2);
+}
+
+.brand-card {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.brand-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-secondary);
+}
+
+.brand-card img {
+    filter: grayscale(1);
+    opacity: 0.6;
+}
+
+.brand-card:hover img {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#categories-section {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+#brands-section {
+    animation: fadeIn 1s ease-out forwards;
+}
